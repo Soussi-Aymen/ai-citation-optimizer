@@ -1,5 +1,12 @@
-onlyBuiltDependencies:
-  - esbuild
+allowBuilds:
+  esbuild: true
+minimumReleaseAge: 1440
+trustPolicy: no-downgrade
+engineStrict: true
+preferFrozenLockfile: true
+autoInstallPeers: true
+strictPeerDependencies: false
+storeDir: node_modules/.pnpm-store
 catalog:
   vite: npm:@voidzero-dev/vite-plus-core@8.4.4000
   vitest: 5.1.2

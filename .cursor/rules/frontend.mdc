@@ -21,7 +21,7 @@ frontend/src/
 ## Conventions
 
 - Package manager: **pnpm** (`packageManager` pinned in `package.json`)
-- Security: `.npmrc` enforces lockfile + `minimum-release-age`; never switch back to npm
+- Security: `pnpm-workspace.yaml` sets `minimumReleaseAge: 1440`; never switch back to npm
 - TypeScript: **strict** mode. `pnpm check` runs oxlint, oxfmt, and type checks from `vite.config.ts`
 - Styling: Tailwind in TSX; global styles in `index.css` / `App.css`
 - API types live in `src/types/api.ts`; use `apiUrl()` from `src/lib/api.ts`
